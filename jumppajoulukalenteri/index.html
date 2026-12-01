@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jumppajoulukalenteri</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="heading">
+      <h1>Jumppajoulukalenteri</h1>
+      <div class="progress"><span id="progressText">0 / 24 tehty</span><div class="progress-track"><div id="progressFill"></div></div></div>
+    </header>
+    <section class="calendar" aria-label="Joulukalenterin 24 luukkua">
+      <div class="winter-scene" aria-hidden="true"></div>
+      <div id="doors" class="doors"></div>
+    </section>
+    <p class="hint" id="hint"></p>
+    <footer>Hyvää joulua ja liikunnan iloa! 🎄</footer>
+  </main>
+  <dialog id="exerciseDialog" aria-labelledby="exerciseTitle">
+    <button class="close" id="closeDialog" aria-label="Sulje">×</button>
+    <p class="dialog-label" id="dayLabel"></p>
+    <div class="exercise-art" id="exerciseArt" aria-hidden="true"></div>
+    <h2 id="exerciseTitle"></h2>
+    <p id="exerciseCount" class="count"></p>
+    <button id="doneButton" class="done-button">✓ Merkitse tehdyksi</button>
+  </dialog>
+</body>
+</html>
